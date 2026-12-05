@@ -35,11 +35,49 @@ if ("IntersectionObserver" in window && !reducedMotion.matches) {
 }
 
 const topbar = document.querySelector(".topbar");
+const menuToggle = document.querySelector("#mobile-menu-toggle");
+const navMenu = document.querySelector("#nav-sections");
+const mobileViewport = window.matchMedia("(max-width:575.98px)");
+
+function syncHeaderHeight() {
+    root.style.setProperty("--nav-height", `${topbar.offsetHeight}px`);
+}
+
+function setMobileMenu(open) {
+    navMenu.classList.toggle("is-open", open);
+    menuToggle.setAttribute("aria-expanded", String(open));
+    menuToggle.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
+    syncHeaderHeight();
+    scheduleScrollUpdate();
+}
+
+root.classList.add("mobile-menu-ready");
+menuToggle.hidden = false;
+syncHeaderHeight();
+
+menuToggle.addEventListener("click", () => {
+    setMobileMenu(menuToggle.getAttribute("aria-expanded") !== "true");
+});
+
+navMenu.addEventListener("click", (event) => {
+    if (mobileViewport.matches && event.target.closest("a")) {
+        setMobileMenu(false);
+    }
+});
+
+topbar.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && mobileViewport.matches && navMenu.classList.contains("is-open")) {
+        setMobileMenu(false);
+        menuToggle.focus();
+    }
+});
+
+mobileViewport.addEventListener("change", () => setMobileMenu(false));
 
 if ("ResizeObserver" in window) {
-    // Keep viewport sizing and anchor offsets aligned with the actual sticky header.
     const headerObserver = new ResizeObserver(() => {
-        root.style.setProperty("--nav-height", `${topbar.offsetHeight}px`);
+        syncHeaderHeight();
+        scheduleScrollUpdate();
     });
     headerObserver.observe(topbar);
 }
