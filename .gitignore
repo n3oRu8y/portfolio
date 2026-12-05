@@ -1,0 +1,8 @@
+# macOS metadata
+.DS_Store
+
+# Local editor settings and temporary files
+.idea/
+.vscode/
+*.swp
+*~

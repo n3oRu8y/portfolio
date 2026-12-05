@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ko" data-bs-theme="dark" class="section-paging">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="박윤성의 포트폴리오">
+    <meta property="og:title" content="박윤성의 포트폴리오">
+    <title>Yoonsung Pak | 홈</title>
+    <script>
+        try {
+            if (localStorage.getItem("portfolio-theme") === "light") document.documentElement.dataset.bsTheme = "light";
+        } catch {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="icon" type="image/png" href="./assets/white-cat.png">
+    <link rel="stylesheet" href="./assets/style.css">
+    <script src="./assets/site.js" defer></script>
+</head>
+<body>
+    <a class="skip-link visually-hidden-focusable position-fixed z-3 p-2" href="#main">본문으로 건너뛰기</a>
+    <header class="topbar sticky-top border-bottom">
+        <div class="reading-progress" aria-hidden="true"></div>
+        <nav class="container navbar column-gap-3 row-gap-2 py-2" aria-label="주 내비게이션">
+            <a class="wordmark d-inline-flex align-items-center gap-2" href="#top"><img src="./assets/white-cat.png" class="rounded-circle" width="30" height="30" alt="">Yoonsung Pak</a>
+            <div class="nav nav-sections col-12 col-sm-auto order-2 order-sm-1 ms-sm-auto justify-content-between align-items-center gap-2 gap-md-4">
+                <a class="nav-link" href="#about">About</a><a class="nav-link" href="#work">Projects</a><a class="nav-link" href="#stack">Stack</a><a class="nav-link" href="#contact">Contact</a><a class="nav-link nav-blog d-inline-flex align-items-center gap-1 py-1 px-2 border rounded" href="https://blog.yoonsu.ng">Blog <span aria-hidden="true">↗</span></a>
+            </div>
+            <button id="theme" type="button" class="theme-button d-grid rounded-circle p-0 border order-1 order-sm-2" aria-label="라이트 모드" aria-pressed="false">
+                <span class="theme-icon" aria-hidden="true">
+                    <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+                    </svg>
+                    <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+                        <path d="M20 15.5A8.4 8.4 0 0 1 8.5 4 8.4 8.4 0 1 0 20 15.5Z"/>
+                    </svg>
+                </span>
+            </button>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="hero position-relative" id="top" tabindex="-1" aria-labelledby="hero-title">
+            <div class="container row g-0 mx-auto position-relative align-items-center hero-grid">
+                <div class="col-lg-7">
+                    <p class="eyebrow entrance"><span class="status-dot"></span> COMPUTER ENGINEERING · BACKEND</p>
+                    <h1 class="entrance hero-name" id="hero-title">Yoonsung Pak
+                        <span class="hero-name-ko" lang="ko">박윤성</span></h1>
+                    <p class="hero-description entrance">API 설계와 데이터 모델링을 중심으로<br>웹 서비스의 구조와 배포 과정을 공부합니다.</p>
+                    <div class="d-flex flex-wrap gap-2 entrance">
+                        <a class="btn action action-primary d-inline-flex align-items-center" href="#work">프로젝트 보기 <span aria-hidden="true">↓</span></a>
+                        <a class="btn action d-inline-flex align-items-center" href="https://github.com/yoonsungpak">GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <div class="col-lg-5 terminal-wrap entrance">
+                    <img class="hero-avatar d-block mx-auto rounded-circle" src="./assets/white-cat.png" width="220" height="220" alt="흰 고양이 프로필 사진">
+                    <div class="terminal overflow-hidden" aria-hidden="true">
+                        <div class="terminal-bar"><span class="terminal-lights d-flex gap-1"><i></i><i></i><i></i></span><span>yoonsung — zsh</span><span>~/</span></div>
+                        <div class="terminal-body">
+                            <div><b>$</b> whoami</div>
+                            <div class="terminal-output">yoonsung</div>
+                            <div><b>$</b> cat focus.txt</div>
+                            <div class="terminal-output">API design<br>Data modeling<br>Web deployment</div>
+                            <div><b>$</b> <span class="cursor"></span></div>
+                        </div>
+                    </div>
+                </div>
+                <nav class="section-navigation" lang="en" aria-label="Previous and next sections">
+                    <a class="section-link section-link-next" href="#about">About <span aria-hidden="true">↓</span></a>
+                </nav>
+            </div>
+        </section>
+        <section class="container section position-relative d-flex flex-column justify-content-center" id="about" tabindex="-1" aria-labelledby="about-title">
+            <div class="section-heading mb-4 mb-md-5 reveal"><span class="section-label">/ PROFILE</span><h2 id="about-title">About me<span>.</span></h2></div>
+            <div class="row g-4">
+                <div class="col-lg-5 reveal">
+                    <p class="profile-title">조선대학교 AISW학부<br>컴퓨터공학전공</p>
+                    <p class="muted">백엔드 개발을 공부하고 있습니다.</p>
+                </div>
+                <div class="col-lg-7 reveal">
+                    <h3 class="small-heading mb-2">Education</h3>
+                    <dl class="mb-4">
+                        <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 py-2 border-top"><dt>조선대학교</dt><dd class="mb-0">2026 – 현재 · 1학년 재학 중</dd></div>
+                        <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 py-2 border-top"><dt>세광고등학교</dt><dd class="mb-0">2023 – 2026 · 졸업</dd></div>
+                        <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 py-2 border-top"><dt>세광중학교</dt><dd class="mb-0">2020 – 2022 · 졸업</dd></div>
+                        <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 py-2 border-top"><dt>샛별초등학교</dt><dd class="mb-0">2013 – 2019 · 졸업</dd></div>
+                    </dl>
+                    <h3 class="small-heading mb-2">Certifications</h3>
+                    <dl class="mb-0"><div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 py-2 border-top"><dt>SQLD</dt><dd class="mb-0">2026 · 한국데이터산업진흥원</dd></div></dl>
+                </div>
+            </div>
+            <nav class="section-navigation" lang="en" aria-label="Previous and next sections">
+                <a class="section-link section-link-prev" href="#top"><span aria-hidden="true">↑</span> Home</a>
+                <a class="section-link section-link-next" href="#work">Projects <span aria-hidden="true">↓</span></a>
+            </nav>
+        </section>
+        <section class="container section position-relative d-flex flex-column justify-content-center" id="work" tabindex="-1" aria-labelledby="work-title">
+            <div class="section-heading mb-4 mb-md-5 reveal"><span class="section-label">/ SELECTED WORK</span><h2 id="work-title">Projects<span>.</span></h2></div>
+            <div class="row g-3">
+                <div class="col-md-6 reveal">
+                    <a class="card project h-100 overflow-hidden" href="https://github.com/yoonsungpak/echoboard">
+                        <div class="project-art d-grid position-relative overflow-hidden echo" aria-hidden="true"><div class="echo-lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+                        <div class="card-body p-4"><h3>EchoBoard <span aria-hidden="true">↗</span></h3><p>TypeScript와 Express로 만든 웹 게시판</p><ul class="tags d-flex flex-wrap gap-2 list-unstyled mb-0"><li>TypeScript</li><li>Express</li></ul></div>
+                    </a>
+                </div>
+                <div class="col-md-6 reveal">
+                    <a class="card project h-100 overflow-hidden" href="https://github.com/yoonsungpak/blog">
+                        <div class="project-art d-grid position-relative overflow-hidden blog" aria-hidden="true"><div class="paper"><i></i><i></i><i></i><i></i></div></div>
+                        <div class="card-body p-4"><h3>Blog <span aria-hidden="true">↗</span></h3><p>Spring Boot와 Next.js로 만든 개인 블로그</p><ul class="tags d-flex flex-wrap gap-2 list-unstyled mb-0"><li>Spring Boot</li><li>Next.js</li></ul></div>
+                    </a>
+                </div>
+            </div>
+            <nav class="section-navigation" lang="en" aria-label="Previous and next sections">
+                <a class="section-link section-link-prev" href="#about"><span aria-hidden="true">↑</span> About</a>
+                <a class="section-link section-link-next" href="#stack">Tech Stack <span aria-hidden="true">↓</span></a>
+            </nav>
+        </section>
+        <section class="container section position-relative d-flex flex-column justify-content-center" id="stack" tabindex="-1" aria-labelledby="stack-title">
+            <div class="section-heading mb-4 mb-md-5 reveal"><span class="section-label">/ TOOLKIT</span><h2 id="stack-title">Tech stack<span>.</span></h2></div>
+            <div class="row g-3">
+                <div class="col-12">
+                    <div class="card tech-group h-100 p-3 p-lg-4 reveal">
+                        <h3>언어</h3>
+                        <ul class="tech-list d-grid gap-2 list-unstyled mb-0">
+                            <li><span class="tech-logo d-grid rounded"><img src="./assets/tech/c.svg" width="23" height="23" alt=""></span><span>C</span></li>
+                            <li><span class="tech-logo d-grid rounded"><img src="./assets/tech/cplusplus.svg" width="23" height="23" alt=""></span><span>C++</span></li>
+                            <li><span class="tech-logo d-grid rounded"><img src="./assets/tech/javascript.svg" width="23" height="23" alt=""></span><span>JavaScript</span></li>
+                            <li><span class="tech-logo d-grid rounded"><img src="./assets/tech/typescript.svg" width="23" height="23" alt=""></span><span>TypeScript</span></li>
+                            <li><span class="tech-logo d-grid rounded"><img class="tech-logo-duke" src="./assets/tech/duke.svg" width="23" height="23" alt=""></span><span>Java</span></li>
+                            <li><span class="tech-logo d-grid rounded"><img src="./assets/tech/python.svg" width="23" height="23" alt=""></span><span>Python</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="tech-group h-100 px-3 px-lg-4 pt-3 pt-lg-4 reveal">
+                        <h3>프레임워크 · 라이브러리</h3>
+                        <ul class="row row-cols-2 row-cols-md-4 gx-3 list-unstyled mb-0">
+                            <li class="col"><a class="d-flex justify-content-between align-items-center gap-2 border-top py-2 link-body-emphasis link-underline-opacity-0 link-underline-opacity-100-hover" href="https://nextjs.org/" target="_blank" rel="noopener noreferrer">Next.js<span aria-hidden="true">↗</span><span class="visually-hidden"> (새 탭)</span></a></li>
+                            <li class="col"><a class="d-flex justify-content-between align-items-center gap-2 border-top py-2 link-body-emphasis link-underline-opacity-0 link-underline-opacity-100-hover" href="https://spring.io/projects/spring-boot/" target="_blank" rel="noopener noreferrer">Spring Boot<span aria-hidden="true">↗</span><span class="visually-hidden"> (새 탭)</span></a></li>
+                            <li class="col"><a class="d-flex justify-content-between align-items-center gap-2 border-top py-2 link-body-emphasis link-underline-opacity-0 link-underline-opacity-100-hover" href="https://expressjs.com/" target="_blank" rel="noopener noreferrer">Express.js<span aria-hidden="true">↗</span><span class="visually-hidden"> (새 탭)</span></a></li>
+                            <li class="col"><a class="d-flex justify-content-between align-items-center gap-2 border-top py-2 link-body-emphasis link-underline-opacity-0 link-underline-opacity-100-hover" href="https://flask.palletsprojects.com/en/stable/" target="_blank" rel="noopener noreferrer">Flask<span aria-hidden="true">↗</span><span class="visually-hidden"> (새 탭)</span></a></li>
+                            <li class="col"><a class="d-flex justify-content-between align-items-center gap-2 border-top py-2 link-body-emphasis link-underline-opacity-0 link-underline-opacity-100-hover" href="https://nestjs.com/" target="_blank" rel="noopener noreferrer">NestJS<span aria-hidden="true">↗</span><span class="visually-hidden"> (새 탭)</span></a></li>
+                            <li class="col"><a class="d-flex justify-content-between align-items-center gap-2 border-top py-2 link-body-emphasis link-underline-opacity-0 link-underline-opacity-100-hover" href="https://discord.js.org/" target="_blank" rel="noopener noreferrer">discord.js<span aria-hidden="true">↗</span><span class="visually-hidden"> (새 탭)</span></a></li>
+                            <li class="col"><a class="d-flex justify-content-between align-items-center gap-2 border-top py-2 link-body-emphasis link-underline-opacity-0 link-underline-opacity-100-hover" href="https://discordpy.readthedocs.io/en/stable/" target="_blank" rel="noopener noreferrer">discord.py<span aria-hidden="true">↗</span><span class="visually-hidden"> (새 탭)</span></a></li>
+                            <li class="col"><a class="d-flex justify-content-between align-items-center gap-2 border-top py-2 link-body-emphasis link-underline-opacity-0 link-underline-opacity-100-hover" href="https://necord.org/" target="_blank" rel="noopener noreferrer">Necord<span aria-hidden="true">↗</span><span class="visually-hidden"> (새 탭)</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <nav class="section-navigation" lang="en" aria-label="Previous and next sections">
+                <a class="section-link section-link-prev" href="#work"><span aria-hidden="true">↑</span> Projects</a>
+                <a class="section-link section-link-next" href="#contact">Contact <span aria-hidden="true">↓</span></a>
+            </nav>
+        </section>
+        <section class="container section position-relative d-flex flex-column justify-content-center" id="contact" tabindex="-1" aria-labelledby="contact-title">
+            <div class="section-heading mb-4 mb-md-5 reveal"><h2 id="contact-title">Contact<span>.</span></h2></div>
+            <div class="card contact-panel reveal flex-row flex-wrap justify-content-between align-items-center gap-3 p-4 p-lg-5">
+                <p>프로젝트에 대해 궁금한 점이나 협업 제안이 있다면 편하게 연락해 주세요.</p>
+                <div class="contact-links d-flex flex-wrap gap-2">
+                    <a class="btn contact-icon d-grid rounded-circle p-0" href="mailto:yoonsung@yoonsu.ng" aria-label="이메일, yoonsung@yoonsu.ng" title="yoonsung@yoonsu.ng">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="m3 7 9 6 9-6"/>
+                        </svg>
+                    </a>
+                    <a class="btn contact-icon d-grid rounded-circle p-0" href="https://www.instagram.com/y0nsxn/" aria-label="Instagram, @y0nsxn" title="Instagram @y0nsxn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+                            <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r="1" fill="currentColor" stroke="none"/>
+                        </svg>
+                    </a>
+                    <a class="btn contact-icon d-grid rounded-circle p-0" href="https://github.com/yoonsungpak" aria-label="GitHub, Yoonsung Pak" title="GitHub Yoonsung Pak">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                            <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54l-.01-2.07c-3.09.67-3.74-1.31-3.74-1.31-.51-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.11.08 1.69 1.14 1.69 1.14 1 1.69 2.6 1.2 3.24.92.1-.72.39-1.2.7-1.48-2.47-.28-5.07-1.23-5.07-5.49 0-1.21.44-2.2 1.14-2.98-.11-.29-.49-1.41.11-2.94 0 0 .93-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.65.11 2.94.71.78 1.14 1.77 1.14 2.98 0 4.27-2.6 5.2-5.08 5.48.4.35.75 1.03.75 2.08l-.01 3.03c0 .3.2.65.76.54A11.1 11.1 0 0 0 12 .9Z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <nav class="section-navigation" lang="en" aria-label="Previous and next sections">
+                <a class="section-link section-link-prev" href="#stack"><span aria-hidden="true">↑</span> Tech Stack</a>
+            </nav>
+        </section>
+    </main>
+    <footer class="container footer d-flex flex-wrap justify-content-between align-items-center py-4">
+        <a class="wordmark" href="https://github.com/yoonsungpak"><span aria-hidden="true">❯_</span> Yoonsung Pak <span aria-hidden="true">↗</span></a>
+        <a href="#top">맨 위로 ↑</a>
+        <div class="small muted w-100 mt-3 pt-3 border-top">
+            <p class="fw-semibold mb-2" lang="en">Copyright © 2026 Yoonsung Pak. All rights reserved.</p>
+            <p class="mb-2">저작권 고지는 이 사이트의 자체 콘텐츠에 적용됩니다. 외부 로고와 이미지는 각 권리자의 이용 조건을 따릅니다.</p>
+            <p class="mb-0">
+                아이콘 라이선스
+                <a class="link-body-emphasis" href="./assets/tech/LICENSE-devicon.txt">Devicon (MIT)</a>
+                <span aria-hidden="true">·</span>
+                <a class="link-body-emphasis" href="./assets/tech/LICENSE-duke.txt">Duke (BSD 3-Clause)</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
